@@ -52,7 +52,7 @@ GBChargeDoctor 面向 GB/T 27930 充电通信分析场景：导入本地报文�
 | --- | --- |
 | 操作系统 | Windows x64 |
 | 文件格式 | CSV、TXT、ASC、BLF、SocketCAN PCAP |
-| 协议配置 | GB/T 27930-2015、GB/T 27930-2023、GB/T 27930.2-2024。2023 版目前仅支持 CHM/BHM 握手报文识别，完整诊断规则尚未覆盖。 |
+| 协议配置 | GB/T 27930-2015、GB/T 27930-2023、GB/T 27930.2-2024。2023 版支持 CHM/BHM 握手报文识别；[v1.3.0](https://github.com/RupingLiu/GBChargeDoctor-Releases/releases/tag/v1.3.0) 新增部分 BRO/CRO 状态与时序检查，尚不支持完整协议诊断。 |
 | 更新方式 | GitHub Releases + Tauri 自动更新 |
 
 ## 快速开始
